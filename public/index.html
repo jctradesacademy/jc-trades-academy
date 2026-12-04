@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>JC TRADES ACADEMY | Learn. Analyse. Trade. Succeed.</title>
+<style>
+:root{--gold:#f3c51b;--gold2:#b88b00;--bg:#080808;--panel:#141414;--muted:#bdbdbd;--line:#4d3d05}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f7f7;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:var(--gold)}button,input,textarea,select{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid var(--gold2);padding:13px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:900;letter-spacing:.5px;color:var(--gold);font-size:20px}.tag{font-size:11px;color:#ddd;display:block;font-style:italic}
+nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;color:#eee;font-size:14px}
+.wrap{max-width:1100px;margin:auto;padding:28px 5%}.hero{padding:65px 5%;background:radial-gradient(ellipse at 80% 30%,#4a3508 0%,#161006 28%,#080808 68%);border-bottom:1px solid var(--line)}
+.hero-inner{max-width:1100px;margin:auto}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(36px,7vw,68px);line-height:1.03;margin:12px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:590px;color:#ddd;font-size:18px}
+.btn{border:0;border-radius:7px;padding:12px 18px;background:linear-gradient(120deg,#ffe35b,#d39c00);color:#080808;font-weight:800}.btn.secondary{background:#202020;color:#fff;border:1px solid var(--gold2)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.features,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
+.panel,.card{background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid var(--line);border-radius:12px;padding:19px}.panel h3,.card h3{color:var(--gold);margin-top:0}
+h2{font-size:28px;margin:0 0 8px}h2 span{color:var(--gold)}.muted{color:var(--muted)}.section{padding-top:34px;padding-bottom:34px}
+input,textarea,select{width:100%;padding:12px;background:#090909;border:1px solid #5b4a13;color:#fff;border-radius:7px;margin:6px 0 12px}
+label{font-size:13px;color:#ddd}.form{max-width:460px}.hidden{display:none!important}.pill{display:inline-block;border:1px solid var(--gold2);color:var(--gold);border-radius:30px;padding:3px 9px;font-size:11px}
+footer{border-top:1px solid var(--line);padding:25px 5%;color:#aaa;text-align:center;font-size:13px}
+.notice{padding:12px;border-radius:8px;background:#211b08;border:1px solid #715900;color:#f8e8a4;margin:12px 0}.success{background:#102016;border-color:#285c39;color:#b8f0c7}.error{background:#2a1111;border-color:#713232;color:#ffc5c5}
+.course-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.lesson{border-top:1px solid #3a310e;padding:12px 0}.small{font-size:12px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav{gap:10px}.hero{padding-top:48px}.wrap{padding-left:5%;padding-right:5%}}
+</style>
+</head>
+<body>
+<header>
+  <div><div class="brand">◆ JC TRADES ACADEMY</div><span class="tag">Learn, analyse, trade, succeed.</span></div>
+  <nav><a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#account" id="accountNav">Login / Register</a></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">FOREX EDUCATION • SMART MONEY CONCEPTS</div>
+  <h1>MASTER THE<br><span>FOREX MARKETS</span></h1>
+  <p>Build your trading knowledge with structured lessons in Forex fundamentals, Smart Money Concepts, XAUUSD analysis and risk management.</p>
+  <div class="actions"><a href="#courses"><button class="btn">Explore courses →</button></a><a href="#account"><button class="btn secondary">Student login</button></a></div>
+  <p class="small muted">Education first. Discipline always. No guaranteed profits.</p>
+</div></section>
+
+<section class="wrap section"><div class="features">
+  <div class="panel"><h3>01 · Forex foundations</h3><div class="muted">Understand currency pairs, pips, spreads and how markets work.</div></div>
+  <div class="panel"><h3>02 · SMC strategies</h3><div class="muted">Study market structure, liquidity, BOS, CHoCH and order blocks.</div></div>
+  <div class="panel"><h3>03 · Gold trading</h3><div class="muted">Learn analytical approaches to XAUUSD and trading plans.</div></div>
+  <div class="panel"><h3>04 · Risk management</h3><div class="muted">Learn position sizing, stop losses and trading psychology.</div></div>
+</div></section>
+
+<section class="wrap section" id="about"><h2><span>ABOUT</span> JC TRADES ACADEMY</h2><p class="muted">An independent online learning platform designed to help aspiring traders develop market knowledge, analytical skills and disciplined habits. Lessons are educational and do not provide guaranteed returns.</p></section>
+
+<section class="wrap section" id="courses"><div class="topline"><div><h2>OUR <span>COURSES</span></h2><p class="muted">Browse courses and sign in to access your learning area.</p></div><span class="pill">FREE + PREMIUM</span></div><div id="courseList" class="cards"><div class="panel">Connect your Supabase project to load the course catalogue.</div></div></section>
+
+<section class="wrap section" id="account"><h2><span>STUDENT</span> AREA</h2><div id="accountMessage" class="notice">Create an account or log in to access your dashboard. Site authentication becomes active after Supabase setup.</div>
+<div id="authForms" class="features">
+  <div class="panel form"><h3>Create student account</h3><label>Full name</label><input id="signupName" autocomplete="name" placeholder="Your full name"><label>Email</label><input id="signupEmail" type="email" autocomplete="email" placeholder="you@example.com"><label>Password</label><input id="signupPassword" type="password" autocomplete="new-password" placeholder="At least 8 characters"><button class="btn" id="signupBtn">Create account</button></div>
+  <div class="panel form"><h3>Student login</h3><label>Email</label><input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com"><label>Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password"><button class="btn" id="loginBtn">Log in</button></div>
+</div>
+<div id="studentDashboard" class="panel hidden"><div class="topline"><div><h3 id="welcome">Welcome</h3><p class="muted">Your courses and learning progress.</p></div><button class="btn secondary" id="logoutBtn">Log out</button></div><div id="myCourses"></div></div>
+<div id="adminPanel" class="panel hidden"><h3>Academy admin</h3><p class="muted">Create and publish courses and lessons. The first three lessons in each course are automatically free; lesson 4 onward requires paid enrollment. Your account must be promoted to admin in Supabase first.</p>
+<div class="features"><div><label>Course title</label><input id="newCourseTitle" placeholder="e.g. SMC Foundations"><label>Description</label><textarea id="newCourseDescription" placeholder="What students will learn"></textarea><label>Price in UGX (0 for free)</label><input id="newCoursePrice" type="number" min="0" value="0"><label><input id="newCoursePremium" type="checkbox" style="width:auto"> Premium course</label><label><input id="newCoursePublished" type="checkbox" style="width:auto"> Publish immediately</label><button class="btn" id="createCourseBtn">Create course</button></div>
+<div><label>Course</label><select id="lessonCourse"></select><label>Lesson title</label><input id="newLessonTitle" placeholder="Lesson title"><label>Lesson text</label><textarea id="newLessonContent" rows="4" placeholder="Write lesson content"></textarea><label>Optional video URL</label><input id="newLessonVideo" type="url" placeholder="https://..."><p class="small muted">The first three lessons in each course are automatically free. Lesson 4 onward is premium and requires paid enrollment.</p><button class="btn" id="createLessonBtn">Add lesson</button></div></div>
+</div>
+</section>
+</main>
+<footer>© 2026 JC TRADES ACADEMY · Learn, analyse, trade, succeed.<br><br>Trading involves risk. Educational content is not investment advice and does not guarantee profits.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+let supabase = null, currentUser = null, currentProfile = null, courses = [];
+const $ = id => document.getElementById(id);
+function message(text, type="notice"){const el=$("accountMessage");el.className=type;el.textContent=text;}
+async function init(){
+  try{
+    const cfg=await fetch("/api/config").then(r=>r.json());
+    if(!cfg.supabaseUrl || !cfg.supabaseAnonKey){message("Website preview mode: connect Supabase using the setup guide to activate secure student accounts and course storage.");renderSampleCourses();return;}
+    supabase=window.supabase.createClient(cfg.supabaseUrl,cfg.supabaseAnonKey);
+    const {data:{session}}=await supabase.auth.getSession();
+    if(session) await loadUser(session.user);
+    supabase.auth.onAuthStateChange((_event,session)=>{if(session) loadUser(session.user); else showLoggedOut();});
+    await loadCourses();
+  }catch(e){console.error(e);message("Could not connect to the learning database. Check the setup configuration.","error");}
+}
+function renderSampleCourses(){
+  const samples=[["Forex Fundamentals","Start with currency pairs, pips and spreads.",0,false],["Smart Money Concepts","Market structure, liquidity, BOS and CHoCH.",0,false],["XAUUSD Trading Masterclass","A structured gold-trading learning path.",50000,true],["Risk Management","Position sizing and protecting trading capital.",0,false]];
+  $("courseList").innerHTML=samples.map(c=>`<article class="card"><span class="pill">${c[3]?"PREMIUM":"FREE"}</span><h3>${c[0]}</h3><p class="muted">${c[1]}</p><b>${c[3]?"UGX "+c[2].toLocaleString():"Free"}</b><p class="small muted">Demo catalogue — connect Supabase to publish real lessons.</p></article>`).join("");
+}
+async function loadUser(user){
+  currentUser=user;
+  let {data:profile}=await supabase.from("profiles").select("*").eq("id",user.id).maybeSingle();
+  if(!profile){const name=user.user_metadata?.full_name||"";const result=await supabase.from("profiles").insert({id:user.id,full_name:name}).select().single();profile=result.data;}
+  currentProfile=profile;
+  $("authForms").classList.add("hidden");$("studentDashboard").classList.remove("hidden");
+  $("welcome").textContent="Welcome, "+(profile?.full_name||user.email);
+  if(profile?.is_admin){$("adminPanel").classList.remove("hidden");await loadAdminCourses();}
+  await loadMyCourses();
+}
+function showLoggedOut(){currentUser=null;currentProfile=null;$("authForms").classList.remove("hidden");$("studentDashboard").classList.add("hidden");$("adminPanel").classList.add("hidden");}
+async function loadCourses(){
+  const {data,error}=await supabase.from("courses").select("*").eq("is_published",true).order("created_at",{ascending:false});
+  if(error){console.error(error);return;}
+  courses=data||[];
+  $("courseList").innerHTML=courses.length?courses.map(c=>`<article class="card"><span class="pill">${c.is_premium?"PREMIUM":"FREE"}</span><h3>${esc(c.title)}</h3><p class="muted">${esc(c.description||"")}</p><b>${c.is_premium?"UGX "+Number(c.price_ugx).toLocaleString():"Free"}</b><div class="course-actions"><button class="btn secondary" onclick="openCourse('${c.id}')">View lessons</button>${c.is_premium?`<button class="btn" onclick="buyCourse('${c.id}')">Enroll</button>`:""}</div></article>`).join(""):'<div class="panel">No courses have been published yet. Check back soon.</div>';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function loadMyCourses(){
+  const {data}=await supabase.from("enrollments").select("course_id,payment_status,courses(title)").eq("user_id",currentUser.id);
+  $("myCourses").innerHTML=(data||[]).length?(data||[]).map(e=>`<div class="lesson"><b>${esc(e.courses?.title||"Course")}</b> · ${e.payment_status}</div>`).join(""):"<p class='muted'>You haven't enrolled in any premium courses yet. Browse the course catalogue above.</p>";
+}
+async function openCourse(id){
+  if(!currentUser){message("Please create an account or log in to view course lessons.");location.hash="#account";return;}
+  const course=courses.find(c=>c.id===id);if(!course)return;
+  const {data:lessons,error}=await supabase.from("lessons").select("*").eq("course_id",id).order("lesson_number");
+  if(error){message("Lessons are not available for this account. Premium lessons require enrollment.","error");return;}
+  const box=document.createElement("div");box.className="panel";box.innerHTML=`<h3>${esc(course.title)}</h3><p class="muted small">Lessons 1–3 are free previews. Lessons 4 onward require paid enrollment.</p>`+(lessons||[]).map(l=>`<div class="lesson"><b>Lesson ${l.lesson_number}: ${esc(l.title)}</b>${l.lesson_number<=3?'<span class="pill">FREE</span>':'<span class="pill">PREMIUM</span>'}<p>${esc(l.content||"")}</p>${l.video_url?`<a href="${esc(l.video_url)}" target="_blank" rel="noopener">Watch lesson video</a>`:""}</div>`).join("")||"<p>No lessons published yet.</p>";
+  $("myCourses").prepend(box);$("account").scrollIntoView({behavior:"smooth"});
+}
+async function buyCourse(id){
+  if(!currentUser){message("Please log in before enrolling.");location.hash="#account";return;}
+  const course=courses.find(c=>c.id===id);if(!course)return;
+  const cfg=await fetch("/api/config").then(r=>r.json());
+  if(!cfg.paymentsEnabled){message("Online payments are not active yet. Flutterwave approval is still pending; you can continue using free lessons.","notice");return;}
+  const {data:{user}}=await supabase.auth.getUser();
+  const {data,error}=await supabase.from("profiles").select("full_name").eq("id",user.id).single();
+  if(error){message("Could not load your profile.","error");return;}
+  const response=await fetch("/api/create-payment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({amount:course.price_ugx,courseId:id,customerEmail:user.email,customerName:data.full_name,userId:user.id})});
+  const result=await response.json();if(!response.ok){message(result.error||"Payment could not start.","error");return;}
+  location.href=result.checkoutUrl;
+}
+$("signupBtn").onclick=async()=>{
+  if(!supabase){message("Connect Supabase first using the setup guide.");return;}
+  const name=$("signupName").value.trim(),email=$("signupEmail").value.trim(),password=$("signupPassword").value;
+  if(!name||!email||password.length<8){message("Enter your name, a valid email and a password of at least 8 characters.","error");return;}
+  const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name}}});
+  if(error){message(error.message,"error");return;}
+  if(data.user && !data.session) message("Account created. Check your email to confirm your address, then log in.","success");
+  else message("Your student account has been created.","success");
+};
+$("loginBtn").onclick=async()=>{
+  if(!supabase){message("Connect Supabase first using the setup guide.");return;}
+  const {data,error}=await supabase.auth.signInWithPassword({email:$("loginEmail").value.trim(),password:$("loginPassword").value});
+  if(error){message(error.message,"error");return;}await loadUser(data.user);message("You are logged in.","success");
+};
+$("logoutBtn").onclick=async()=>{await supabase.auth.signOut();showLoggedOut();message("You have logged out.");};
+async function loadAdminCourses(){
+  const {data}=await supabase.from("courses").select("id,title").order("created_at",{ascending:false});
+  $("lessonCourse").innerHTML=(data||[]).map(c=>`<option value="${c.id}">${esc(c.title)}</option>`).join("");
+}
+$("createCourseBtn").onclick=async()=>{
+  const title=$("newCourseTitle").value.trim();if(!title)return message("Enter a course title.","error");
+  const {error}=await supabase.from("courses").insert({title,description:$("newCourseDescription").value,price_ugx:Number($("newCoursePrice").value||0),is_premium:$("newCoursePremium").checked,is_published:$("newCoursePublished").checked});
+  if(error)return message(error.message,"error");message("Course created.","success");await loadCourses();await loadAdminCourses();
+};
+$("createLessonBtn").onclick=async()=>{
+  const course_id=$("lessonCourse").value,title=$("newLessonTitle").value.trim();if(!course_id||!title)return message("Choose a course and enter a lesson title.","error");
+  const {data:existing,error:countError}=await supabase.from("lessons").select("lesson_number").eq("course_id",course_id).order("lesson_number",{ascending:false}).limit(1);
+  if(countError)return message(countError.message,"error");
+  const lesson_number=(existing&&existing.length?existing[0].lesson_number:0)+1;
+  const {error}=await supabase.from("lessons").insert({course_id,lesson_number,title,content:$("newLessonContent").value,video_url:$("newLessonVideo").value||null,is_preview:lesson_number<=3,sort_order:lesson_number});
+  if(error)return message(error.message,"error");message(`Lesson ${lesson_number} added. ${lesson_number<=3?"It is free.":"It requires paid enrollment."}`,"success");
+};
+init();
+</script>
+</body>
+</html>
