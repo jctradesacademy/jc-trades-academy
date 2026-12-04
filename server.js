@@ -47,6 +47,14 @@ app.get("/lessons/:courseId", async (req, res) => {
   res.json(data);
 });
 
+app.get("/api/config", (req, res) => {
+  res.json({
+    supabaseUrl: process.env.SUPABASE_URL,
+    supabaseAnonKey: process.env.SUPABASE_ANON_KEY,
+    paymentsEnabled: false
+  });
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
